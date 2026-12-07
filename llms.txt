@@ -9,9 +9,9 @@ OneScroll is an iPhone app for long (scrolling) screenshots. It watches the scre
 - Start from Control Center (the Long Screenshot control) or the big button in the app, choose to share the entire screen, scroll down or up at an even pace, then stop from the red recording indicator.
 - The finished image is saved to Photos automatically, with a notification. The start and end can be cropped before saving again or sharing.
 - The Dynamic Island and the recording dot are erased from the image. The status bar is removed by default and can be kept in Settings.
-- Everything is stitched on the iPhone. Nothing is uploaded, there is no account, and the app collects no data. It only asks for permission to add photos.
+- Everything is stitched on the iPhone. Nothing is uploaded, there are no ads and no tracking, there is no account, and the app collects no data. It only asks for permission to add photos.
 - Some videos and password fields are protected by iOS and record as black.
-- Requires an iPhone with iOS 27 or later.
+- Requires an iPhone with iOS 27 or later. It is a small download, about 2.5 MB.
 - Free to download. The first 5 long screenshots are free; a one-time in-app purchase (US$2.99 in the US; prices vary by country) then unlocks unlimited use. No subscription. Restore Purchases brings it back on a new iPhone.
 - App languages: English, Simplified Chinese, Traditional Chinese and Japanese.
 
@@ -23,10 +23,13 @@ OneScroll is an iPhone app for long (scrolling) screenshots. It watches the scre
 - [How to Take a Long Screenshot in Any iPhone App](https://onescrollapp.com/long-screenshot-any-app-iphone/): Full Page only works in apps that support it. How to take a long screenshot in almost any iPhone app by scrolling once, and what can't be captured.
 - [How to Stitch Screenshots Together on iPhone](https://onescrollapp.com/stitch-screenshots-iphone/): iPhone has no one-tap way to stitch screenshots. Three options: Combine Images in Shortcuts, a stitching app, or one long screenshot instead.
 - [Choosing a Long Screenshot App for iPhone: 6 Things to Check](https://onescrollapp.com/choose-long-screenshot-app-iphone/): Six things to check before picking a long screenshot app for iPhone: clean joins, a clean top, no leftover recording, supported apps, price and privacy.
+- [OneScroll vs Picsew vs Tailor: iPhone Long Screenshot Apps Compared](https://onescrollapp.com/onescroll-vs-picsew-vs-tailor/): Compare OneScroll, Picsew, and Tailor for taking scrolling screenshots on iPhone. See how they differ in workflow, iOS support, Dynamic Island cleanup, privacy, and pricing.
+- [All guides](https://onescrollapp.com/guides/): the list of the guides above
 
 ## Help and policies
 
 - [Help and FAQ](https://onescrollapp.com/help.html): getting started, problems, purchases, contact
+- [About OneScroll](https://onescrollapp.com/about.html): who makes it, how it is built, how to get in touch
 - [Privacy policy](https://onescrollapp.com/privacy.html): nothing is collected or uploaded
 - [OneScroll on the App Store](https://apps.apple.com/app/id6829387998)
 - Contact: onescroll.help@gmail.com

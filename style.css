@@ -924,6 +924,9 @@ main details p { margin: 0 0 10px; }
 .guide th, .guide td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
 .guide thead th { font-family: var(--serif); font-size: 16px; }
 .guide tbody th { font-weight: 600; white-space: nowrap; }
+/* 对比页的表：每行开头那格的字长，让它换行，四列一样宽 */
+.guide table.wrap { min-width: 640px; table-layout: fixed; }
+.guide table.wrap tbody th { white-space: normal; }
 .guide-cta { text-align: center; margin: 28px 0; padding: 26px 22px 22px; }
 .guide-cta .cta-title { font: 700 22px/1.25 var(--serif); color: var(--ink); margin: 0 0 6px; }
 .guidelist { margin-top: 16px; }

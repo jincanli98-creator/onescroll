@@ -1,4 +1,15 @@
 User-agent: *
 Allow: /
 
+# AI crawlers and assistants are welcome as well. They are listed by name so
+# the permission is explicit instead of implied by the rule above.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://onescrollapp.com/sitemap.xml
