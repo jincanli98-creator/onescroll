@@ -1,6 +1,6 @@
 # OneScroll: Long Screenshot
 
-> Tap once in Control Center, scroll, then stop. OneScroll stitches as you go and saves one long screenshot to Photos. Everything happens on your iPhone.
+> Capture long and scrolling screenshots in almost any iPhone app. Start from Control Center, scroll once; stitched on-device. 5 free, then US$2.99 one-time.
 
 OneScroll is an iPhone app for long (scrolling) screenshots. It watches the screen while you scroll, stitches the frames on the iPhone as you go, and saves the result to Photos as one image. It works in almost any app that scrolls, such as chats, social feeds, web pages and shopping pages. iPhone's built-in Full Page option only appears in some apps, such as Safari.
 
